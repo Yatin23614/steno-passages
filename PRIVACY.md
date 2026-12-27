@@ -1,6 +1,6 @@
 # Steno Dictation: privacy policy
 
-Last updated: 23 December 2026
+Last updated: 27 December 2026
 
 Steno Dictation is an independent practice app for shorthand students. This policy explains what happens to your information.
 
@@ -18,4 +18,4 @@ Steno Dictation is an independent practice app for shorthand students. This poli
 
 **Changes.** Any change to this policy will be posted on this page with a new date.
 
-**Contact.** Use the developer email address shown on the app's Google Play page.
+**Contact.** Ask a question at https://github.com/Yatin23614/steno-passages/issues. Messages there are public, so leave out personal details.
